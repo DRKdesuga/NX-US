@@ -22,13 +22,6 @@ Nexus is a **full-stack AI assistant** built with **Spring Boot 3.2 (Java 21)** 
 * Dynamic and contextual responses
 * DTO-based request/response validation
 
-### 🧠 NLP Engine (Local)
-
-* Built using **DJL (Deep Java Library)** with **PyTorch embeddings**
-* Intent classification via cosine similarity
-* Slot extraction using regex per intent (music, playlist, GPT)
-* Returns structured results: `{ intent, slots, rawText }`
-
 ### 🧩 Architecture
 
 * **Layered Design** — controller → service → dto/errors
