@@ -11,6 +11,6 @@ public class PingController {
     //Controller to look for server status.
     @GetMapping(produces = MediaType.APPLICATION_JSON_VALUE)
     public ResponseEntity<PingResponse> ping() {
-        return ResponseEntity.ok(new PingResponse("Server is running"));
+        return ResponseEntity.ok(new PingResponse("Nexus backend is running."));
     }
 }
